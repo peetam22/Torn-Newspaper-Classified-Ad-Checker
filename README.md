@@ -30,3 +30,7 @@ The userscript includes GitHub `@updateURL` and `@downloadURL` metadata so Tampe
 [GitHub repository](https://github.com/peetam22/Torn-Newspaper-Classified-Ad-Checker)
 
 Created by **peeta22**.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
