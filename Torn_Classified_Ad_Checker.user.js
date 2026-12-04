@@ -4,6 +4,7 @@
 // @version      1.6
 // @description  Checks whether your classified advertisement is still active.
 // @author       peeta22
+// @license      MIT
 // @homepageURL  https://github.com/peetam22/Torn-Newspaper-Classified-Ad-Checker
 // @supportURL   https://github.com/peetam22/Torn-Newspaper-Classified-Ad-Checker/issues
 // @updateURL    https://raw.githubusercontent.com/peetam22/Torn-Newspaper-Classified-Ad-Checker/main/Torn_Classified_Ad_Checker.user.js
