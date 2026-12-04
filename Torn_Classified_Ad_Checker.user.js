@@ -126,10 +126,7 @@
 
             // Only match actual advertisement links
             if (
-                advertiserID === playerID &&
-                new RegExp(`\\\\[\\\\s*${playerID}\\\\s*\\\\]`).test(
-                    link.textContent
-                )
+                link.textContent.includes(`[${playerID}]`)
             ) {
                 found = true;
                 break;
