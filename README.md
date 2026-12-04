@@ -14,6 +14,17 @@ A Tampermonkey userscript for Torn City that checks whether the currently viewin
   - **Red:** No matching advertisement was found after reaching the bottom of the page.
 - Watches for page changes and rechecks when content loads.
 
+## Screenshots
+
+### Active Advertisement
+![Active classified advertisement](https://raw.githubusercontent.com/peetam22/Torn-Newspaper-Classified-Ad-Checker/main/images/Screenshot%202026-12-04%20073727.png)
+
+### No Active Advertisement
+![No active classified advertisement](https://raw.githubusercontent.com/peetam22/Torn-Newspaper-Classified-Ad-Checker/main/images/Screenshot%202026-12-04%20081312.png)
+
+### Checking Advertisements
+![Checking classified advertisements](https://raw.githubusercontent.com/peetam22/Torn-Newspaper-Classified-Ad-Checker/main/images/Screenshot%202026-12-04%20081346.png)
+
 ## Installation
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/).
