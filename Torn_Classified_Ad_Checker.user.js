@@ -126,6 +126,7 @@
 
             // Only match actual advertisement links
             if (
+                advertiserID === playerID &&
                 link.textContent.includes(`[${playerID}]`)
             ) {
                 found = true;
